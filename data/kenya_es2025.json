@@ -1,0 +1,22 @@
+{
+ "source": "World Bank Enterprise Surveys, Kenya 2025 Country Profile (www.enterprisesurveys.org)",
+ "groups": ["Kenya", "Sub-Saharan Africa", "Lower middle income"],
+ "compare": {
+  "Firms with a checking or savings account (%)": [97.8, 86.7, 86.5],
+  "Firms using banks to finance investment (%)": [42.1, 20.9, 23.2],
+  "Investment financed internally (%)": [59.5, 74.5, 73.9],
+  "Investment financed by banks (%)": [20.7, 8.8, 12.2],
+  "Firms naming access to finance as biggest obstacle (%)": [14.5, 29.1, 21.8]
+ },
+ "by_size": {
+  "sizes": ["Small (5-19)", "Medium (20-99)", "Large (100+)"],
+  "Firms with a bank loan (%)": [35.9, 54.8, 68.3],
+  "Firms using banks to finance investment (%)": [32.8, 46.4, 48.5],
+  "Investment financed internally (%)": [62.2, 58.8, 56.8],
+  "Access to finance is biggest obstacle (%)": [15.8, 10.8, 19.5]
+ },
+ "funding_mix": {
+  "labels": ["Internal funds", "Banks", "Supplier credit", "Equity", "Other"],
+  "Kenya": [59.5, 20.7, 7.9, 7.2, 4.7]
+ }
+}

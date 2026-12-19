@@ -1,0 +1,126 @@
+{
+ "base": 506.9179519364199,
+ "offset": 467.1228762045055,
+ "factor": 57.70780163555854,
+ "points": {
+  "sector": {
+   "Accommodation & food": -20.572356183958068,
+   "Admin & support services": 1.6831539340294759,
+   "Agriculture": 15.570973725402983,
+   "Arts & recreation": -17.085845193909403,
+   "Construction": 12.518373457325104,
+   "Education & health": 21.780431294598376,
+   "Finance & insurance": -1.6975718813981424,
+   "Information & ICT": -2.6926381587691623,
+   "Manufacturing": 8.24932779457489,
+   "Mining & energy": 17.412418225800668,
+   "Not recorded": 4.071096390728733,
+   "Other services": -10.252891019503473,
+   "Professional services": 17.268015041371072,
+   "Real estate & rental": -9.230825206235737,
+   "Retail trade": -15.6373128865223,
+   "Transport & logistics": 6.344220827046015,
+   "Wholesale trade": 11.911147794204664
+  },
+  "business": {
+   "Existing": 17.195307230615942,
+   "New": 10.831064957807836,
+   "Not recorded": 11.61334576637784
+  },
+  "location": {
+   "Not recorded": 40.87071600338166,
+   "Rural": 2.330319660576861,
+   "Urban": -3.561317709168437
+  },
+  "revolving": {
+   "No": 4.501166291556301,
+   "Yes": 35.13855166324983
+  },
+  "lowdoc": {
+   "No": 8.199871623752722,
+   "Yes": 31.439846331048887
+  },
+  "franchise": {
+   "No": 25.32697981638556,
+   "Yes": 14.312738138423338
+  },
+  "real_estate": {
+   "No": -34.26634111407814,
+   "Yes": 73.90605906888105
+  },
+  "term_band": {
+   "10\u201320 yrs": 96.69633279607807,
+   "1\u20133 yrs": -99.0637618687086,
+   "20+ yrs": 73.90605906888105,
+   "3\u20135 yrs": -14.083642779034697,
+   "5\u20137 yrs": 56.77756302550376,
+   "7\u201310 yrs": 8.998673698959905,
+   "\u22641 yr": -83.591505986884
+  },
+  "emp_band": {
+   "0\u20131": -15.939606621910126,
+   "11\u201320": 10.001012435659538,
+   "21\u201350": 25.521421614191905,
+   "2\u20133": -10.767533705405645,
+   "4\u20135": -13.1365306504793,
+   "50+": 48.21242655225444,
+   "6\u201310": -4.2514716695164125
+  },
+  "amt_band": {
+   "100\u2013250k": 20.485010133341273,
+   "1M+": -45.20837330510106,
+   "250\u2013500k": 4.7246310897008374,
+   "25\u201350k": 27.73949726565951,
+   "500k\u20131M": -23.387893372851774,
+   "50\u2013100k": 27.49426005483533,
+   "\u226425k": 27.79258608922045
+  },
+  "guar_band": {
+   "50\u201360%": -13.294783426625973,
+   "60\u201375%": -11.870647871023824,
+   "75\u201385%": -3.059911356928951,
+   "85\u2013100%": 49.24621601638392,
+   "\u226450%": 18.618844592993508
+  }
+ },
+ "labels": {
+  "sector": "Sector",
+  "business": "Business age",
+  "location": "Location",
+  "revolving": "Revolving credit line",
+  "lowdoc": "Low-documentation loan",
+  "franchise": "Franchise",
+  "real_estate": "Backed by real estate",
+  "term_band": "Loan term",
+  "emp_band": "Employees",
+  "amt_band": "Loan amount (USD)",
+  "guar_band": "Government guarantee share"
+ },
+ "features": [
+  "sector",
+  "business",
+  "location",
+  "revolving",
+  "lowdoc",
+  "franchise",
+  "real_estate",
+  "term_band",
+  "emp_band",
+  "amt_band",
+  "guar_band"
+ ],
+ "metrics": {
+  "train_years": "1987\u20132004",
+  "test_years": "2005\u20132010",
+  "n_train": 565589,
+  "n_test": 299752,
+  "default_rate_train": 0.09183170111158456,
+  "default_rate_test": 0.3308968747497932,
+  "auc_scorecard": 0.7805323694520051,
+  "ks_scorecard": 0.45241047419004154,
+  "auc_boosting": 0.812415555297013,
+  "ks_boosting": 0.5018043658773013,
+  "score_min": 333.0327492208405,
+  "score_max": 852.0077986936474
+ }
+}
